@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Swaraj Jengathe — Electronics and Telecommunication engineering student and aspiring software developer.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Swaraj Jengathe | Software Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">Swaraj<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme">☀️</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Swaraj <span>Jengathe</span></h1>
+        <h2>Aspiring Software Developer</h2>
+        <p class="hero-description">I’m a B.Tech Electronics and Telecommunication student interested in building useful web applications. I enjoy solving problems, exploring new technologies, and learning by building projects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore My Projects</a>
+          <a class="button secondary" href="resume.pdf" download>Download Resume <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="quick-links">
+          <a href="mailto:swarajjengathe25@gmail.com">Email</a>
+          <a href="https://github.com/swarajjengathe25-sudo" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/swaraj-jengathe-81351632b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+        <p class="availability"><span></span> Open to learning opportunities and internships</p>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <div class="portrait-glow"></div>
+          <img class="portrait" src="assets/swaraj-profile.webp" alt="Portrait of Swaraj Jengathe">
+          <div class="portrait-caption"><span class="status-dot"></span> Learning · Building · Improving</div>
+        </div>
+        <div class="floating-card"><strong>8.29</strong><span>Current CGPA</span></div>
+        <div class="decor decor-one"></div><div class="decor decor-two"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About <span>Me</span></h2></div>
+      <div class="about-layout">
+        <article class="about-card">
+          <p>I’m pursuing a B.Tech in Electronics and Telecommunication Engineering at G H Raisoni College of Engineering, Nagpur. Alongside my degree, I’m building my skills in software development and modern web technologies.</p>
+          <p>My project work includes responsive web interfaces, JavaScript-based filtering, API integration, and React applications. I value clean implementation, understanding the logic behind the code, and consistent improvement.</p>
+        </article>
+        <div class="about-facts">
+          <div class="fact"><span>Degree</span><strong>B.Tech · ETC</strong></div>
+          <div class="fact"><span>College</span><strong>G H Raisoni, Nagpur</strong></div>
+          <div class="fact"><span>Graduation</span><strong>2028</strong></div>
+          <div class="fact"><span>CGPA</span><strong>8.29</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">TOOLS & TECHNOLOGIES</p><h2>Technical <span>Skills</span></h2></div>
+      <div class="skill-groups">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Languages</h3><div class="badges"><span>C++</span><span>JavaScript (ES6)</span></div></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Frontend</h3><div class="badges"><span>HTML5</span><span>CSS3</span><span>React.js</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Backend & Database</h3><div class="badges"><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div></article>
+        <article class="skill-card"><div class="skill-icon">↔</div><h3>Web Technologies</h3><div class="badges"><span>REST API</span><span>Fetch API</span><span>DOM Manipulation</span><span>Responsive Design</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⚙</div><h3>Tools</h3><div class="badges"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span><span>Vercel</span><span>npm</span></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Featured <span>Projects</span></h2><p class="section-subtitle">A few applications I’ve built while learning and practising web development.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">01 / JAVASCRIPT</span><span class="project-mark">↗</span></div>
+          <h3>Zomato Clone</h3><p>A responsive restaurant listing app with dynamic restaurant cards, filtering, and sorting.</p>
+          <div class="badges"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>DOM</span></div>
+          <div class="project-links"><a href="https://zomato-clone-js.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a href="https://github.com/swarajjengathe25-sudo/zomato-clone-js" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02 / API INTEGRATION</span><span class="project-mark">↗</span></div>
+          <h3>Weather App</h3><p>A weather application that fetches current weather details and handles invalid city searches.</p>
+          <div class="badges"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>OpenWeather API</span></div>
+          <div class="project-links"><a href="https://weather-app-seven-xi-35.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a href="https://github.com/swarajjengathe25-sudo/weather-app" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">03 / REACT</span><span class="project-mark">↗</span></div>
+          <h3>React Top Courses</h3><p>A responsive course browsing app with category-based filtering and reusable React components.</p>
+          <div class="badges"><span>React.js</span><span>JavaScript</span><span>CSS3</span><span>React Hooks</span></div>
+          <div class="project-links"><a href="https://react-top-courses-ten.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a href="https://github.com/swarajjengathe25-sudo/react-top-courses" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="eyebrow">MY ACADEMIC BACKGROUND</p><h2>Education</h2></div>
+      <div class="timeline">
+        <article class="education-card"><span class="timeline-dot"></span><div><span class="date">September 2024 – June 2028</span><h3>B.Tech. · Electronics and Telecommunication Engineering</h3><p>G H Raisoni College of Engineering, Nagpur</p><strong>Current CGPA: 8.29</strong></div></article>
+        <article class="education-card"><span class="timeline-dot"></span><div><span class="date">July 2022 – June 2024</span><h3>Higher Secondary Certificate (HSC)</h3><p>Vishwashanti Junior College, Saoli</p><strong>78% · Maharashtra State Board</strong></div></article>
+        <article class="education-card"><span class="timeline-dot"></span><div><span class="date">March 2022</span><h3>Secondary School Certificate (SSC)</h3><p>Deonil Vidyalaya, Tekadi</p><strong>91% · Maharashtra State Board</strong></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-card">
+        <p class="eyebrow">HAVE AN OPPORTUNITY?</p><h2>Let’s <span>Connect.</span></h2>
+        <p>I’m open to connecting with developers, learning from new experiences, and exploring internship opportunities.</p>
+        <div class="hero-actions centered">
+          <a class="button primary" href="mailto:swarajjengathe25@gmail.com">Send Me an Email ↗</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/swaraj-jengathe-81351632b/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        </div>
+        <p class="contact-email">swarajjengathe25@gmail.com · +91 8261846311</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Swaraj Jengathe. Designed and built with HTML, CSS & JavaScript.</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
